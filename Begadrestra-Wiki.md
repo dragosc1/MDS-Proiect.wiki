@@ -58,7 +58,7 @@ https://trello.com/b/pEjZSd6s/proiect-mds
 
 -------------------------
 
-https://www.youtube.com/watch?v=_xb_0pcFm_A
+[link](https://www.youtube.com/watch?v=_xb_0pcFm_A)
 
 ## Setup
 
