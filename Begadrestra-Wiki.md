@@ -46,7 +46,7 @@ https://trello.com/b/pEjZSd6s/proiect-mds
 ### Class Diagram
 ![image](https://github.com/dragosc1/MDS-Proiect/assets/99143914/14b96e5d-78c0-4814-ab35-6d78238222ec)
 
-### Class Diagram
+### Sequence Diagram
 ![image](https://github.com/dragosc1/MDS-Proiect/assets/99143914/fd8260aa-db56-4703-bbe6-921dd14afa65)
 
 
